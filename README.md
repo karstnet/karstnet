@@ -114,6 +114,38 @@ import karstnet as kn
 print(kn.__version__)
 ```
 
+### Python environment
+
+The file  `karstnet_env.yml` can be used to create a new environment named `karstnet` (modify the first line in the file to change the environment name) with all dependencies including those for running Jupyter notebooks ; e.g. using `conda`, type in a terminal (Python prompt):
+
+```
+conda env create -f karstnet_env.yml
+```
+Then, to activate the environment, type::
+
+```
+conda activate karstnet
+```
+
+
+### Dependencies
+The karstnet package requires the following python packages to function properly:
+
+- geopandas
+- matplotlib
+- mplstereonet
+- networkx
+- numpy
+- pandas
+- pyvista
+- scipy
+
+To use karstnet in a Jupyter notebook, you also need to install the following packages:
+
+- ipykernel
+- ipympl
+- pyvista[jupyter]
+
 ## Documentation and examples
 
 The documentation of Karstnet is on https://karstnet.readthedocs.io.
@@ -173,4 +205,4 @@ Karstnet is developped by the Karstnet team:
 
 ## License
 
-Released under the [MIT license](https://github.com/karstnet/karstnet/blob/master/LICENSE).
+Released under the [MIT license](LICENSE).

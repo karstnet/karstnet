@@ -1,0 +1,23 @@
+name: karstnet
+channels:
+  - conda-forge
+  #- defaults
+dependencies:
+  - python>=3.8
+  - pip
+  - pip:
+    - . #karstnet
+    - ipykernel
+    - ipympl
+    - pyvista[jupyter]
+    - . 
+    # # already installed with `pip install karstnet`:
+    # - geopandas
+    # - matplotlib
+    # - mplstereonet
+    # - networkx
+    # - numpy
+    # - pandas
+    # - pyvista
+    # - pyyaml
+    # - scipy

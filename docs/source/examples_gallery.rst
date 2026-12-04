@@ -7,7 +7,7 @@ Switch to :ref:`Notebooks List <examples_list_file>`.
 
 Various examples are provided in notebooks below to get started with Karstnet.
 
-The notebooks (with related data files) from this doc are available on Github at `<https://github.com/karstnet/karstnet/xxx>`_
+The notebooks (with related data files) from this doc are available on Github at `<https://github.com/karstnet/karstnet/blob/master/docs/source/notebooks/>`_.
 
 
 Basics and visualization tools
@@ -18,7 +18,7 @@ The following notebooks show how to get started with the basics of Karstnet and 
         :maxdepth: 1
 
         A - Basics of Karstnet <notebooks/A-Basics>
-        B - Visualization of graphs in 2D and 3D <notebooks/B-Visualize-karstnet-graphs>
+        B - Visualization of graphs in 2D and 3D <notebooks/B-Visualize-graphs>
 
 Import / export karstic networks
 --------------------------------
