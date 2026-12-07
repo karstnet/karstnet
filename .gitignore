@@ -1,9 +1,14 @@
 karstnet.egg-info/
 .nbgrader.log
-notebooks/.ipynb_checkpoints/
-.pytest_cache/*
-*/__pycache__/*
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
 venv/
 .idea/
 env/
 build/
+docs/source/data/test_export_example.yaml
+docs/source/data/test_export_examples/
+
+zzz*
+.DS_Store

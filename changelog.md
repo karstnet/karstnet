@@ -1,3 +1,14 @@
+
+## V2.0.0 (xx/12/2026) - Julien Straubhaar & Celia Trunz
+- PACKAGE REDESIGN 
+- New modules / packages:
+	- io: import / export functions, various format are handled (previous import export functions still available)
+	- clean: functions used to clean the graph before instantiating the KGraph object
+	- view: functions for plotting / viewing graphs (in 2D and 3D, based on networkx / matplotlib / pyvista) (main argument is a Networkx graph for more generality - can be used with kg.graph for a KGraph object)
+	- tools: various tools and algorithm for graphs
+	- utils: basic utilities
+- New notebooks: numerous notebooks has been added for illustrating different aspects of karstnet
+
 ## V1.2.5 (30/08/2024) - Philippe Renard
 
 - Modifying package structure for distribution via pypi
