@@ -796,10 +796,10 @@ def plot_fit_random_walk_dimension(
         yy_all = np.power(10, poly_fit_params[0] * np.log10(xx_all) + poly_fit_params[1])
 
     # Plot parameters
-    xlabel = '$t$ : time step'
-    ylabel = '$R^2$ : mean square distance'
+    xlabel = r'$t$ : time step'
+    ylabel = r'$R^2$ : mean square distance'
 
-    title = '$R^2\propto t^{2/d_{rw}}$' + ', $d_{rw}$' + f'={drw:.5f} in [{drw_lim_min:.5f}, {drw_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]' 
+    title = r'$R^2\propto t^{2/d_{rw}}$' + r', $d_{rw}$' + f'={drw:.5f} in [{drw_lim_min:.5f}, {drw_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]' 
 
     color_data_all      = 'tab:blue'
     marker_data_all     = '.'

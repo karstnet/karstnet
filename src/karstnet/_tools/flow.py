@@ -584,8 +584,8 @@ def equivalent_conductance(
     :math:`\\lambda_i`, and where the sum goes through the non-zero eigen 
     values.
 
-    Then, for a pair of nodes :math:`(a, b)`, with :math:`q=\delta_a-\delta_b`
-    where :math:`\delta_a(u) = 1` if :math:`u=a` and :math:`\delta_a(u) = 0`
+    Then, for a pair of nodes :math:`(a, b)`, with :math:`q=\\delta_a-\\delta_b`
+    where :math:`\\delta_a(u) = 1` if :math:`u=a` and :math:`\\delta_a(u) = 0`
     otherwise, the equivalent conductance :math:`w_{eq}(a, b)` between 
     :math:`a` and :math:`b` satisfies
     
@@ -735,8 +735,8 @@ def equivalent_conductance_sets(
     values.
 
     Then, for a pair of disjoint node sets :math:`(A, B)`, 
-    with :math:`q=1/|A|\delta_A-1/|B|\delta_B`
-    where :math:`\delta_A(u) = 1` if :math:`u\in a` and :math:`\delta_A(u) = 0`
+    with :math:`q=1/|A|\\delta_A-1/|B|\\delta_B`
+    where :math:`\\delta_A(u) = 1` if :math:`u\\in A` and :math:`\\delta_A(u) = 0`
     otherwise, the equivalent conductance :math:`w_{eq}(A, B)` between 
     :math:`A` and :math:`B` is defined as
     
@@ -887,18 +887,18 @@ def graph_conductance_exponent(
     pairs of nodes, randomly selected; then, assuming the relationship
     
     .. math::
-        \omega_{eq} \propto r^{-d_{\Omega}}
+        \\omega_{eq} \\propto r^{-d_{\\Omega}}
     
     or
 
     .. math::
-        R_{eq} \propto r^{d_{\Omega}}
+        R_{eq} \\propto r^{d_{\\Omega}}
 
-    where :math:`\omega_{eq}` (resp. :math:`R_{eq}`) is the equivalent conductance
+    where :math:`\\omega_{eq}` (resp. :math:`R_{eq}`) is the equivalent conductance
     (resp. equivalent resistance) between two nodes, and :math:`r` the Euclidean 
     distance between the two nodes, the exponent (called resistance exponent or 
-    conductance exponent) :math:`d_{\Omega}` is obtained by fitting 
-    a line on the log-log plot of :math:`\omega_{eq}` as function of :math:`r`.
+    conductance exponent) :math:`d_{\\Omega}` is obtained by fitting 
+    a line on the log-log plot of :math:`\\omega_{eq}` as function of :math:`r`.
 
     This function uses the approximation of the pseudo inverse of 
     the Laplacian matrix by accounting for the first `k` eigen values and 
@@ -1526,9 +1526,9 @@ def plot_fit_conductance_exponent(
 
     # Plot parameters
     xlabel = '$r$ : distance'
-    ylabel = '$\omega_{eq}$ : equivalent conductance'
+    ylabel = r'$\omega_{eq}$ : equivalent conductance'
 
-    title = '$\omega_{eq}\propto r^{-d_{\Omega}}$' + ', $d_{\Omega}$' + f'={dOmega:.5f} in [{dOmega_lim_min:.5f}, {dOmega_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]'
+    title = r'$\omega_{eq}\propto r^{-d_{\Omega}}$' + r', $d_{\Omega}$' + f'={dOmega:.5f} in [{dOmega_lim_min:.5f}, {dOmega_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]'
 
     color_data_all      = 'tab:blue'
     marker_data_all     = 'o'

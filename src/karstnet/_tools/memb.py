@@ -589,7 +589,7 @@ def graph_fractal_dimension_with_memb(
     then, assuming the relationship
     
     .. math::
-        N \propto \\lambda^{-d_f}
+        N \\propto \\lambda^{-d_f}
 
     where :math:`N` is number of graph nodes and :math:`\\lambda` the mean edge 
     length in reduced graph, the fractal dimension :math:`d_f` is obtained by 
@@ -1124,10 +1124,10 @@ def plot_fit_fractal_dimension(
         yy_all = np.power(10, poly_fit_params[0] * np.log10(xx_all) + poly_fit_params[1])
 
     # Plot parameters
-    xlabel = '$\lambda$ : mean edge length'
-    ylabel = '$N$ : number of nodes'
+    xlabel = r'$\lambda$ : mean edge length'
+    ylabel = r'$N$ : number of nodes'
 
-    title = '$N\propto \lambda^{-df}$' + f', df={df:.5f} in [{df_lim_min:.5f}, {df_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]'
+    title = r'$N\propto \lambda^{-df}$' + f', df={df:.5f} in [{df_lim_min:.5f}, {df_lim_max:.5f}] [{100*confidence_level:.2g}% - inter.]'
 
     color_orig      = 'blue'
     marker_orig     = 'D'

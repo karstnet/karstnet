@@ -26,7 +26,7 @@ def laplacian_eigs(
     Computes the first eigen values and vectors of the Laplacian matrix.
 
     Let :math:`L` be the (weighted) Laplacian matrix of the graph, i.e.
-    :math:`L = D - A` is a :math:`n \times n` symmetric matrix, where 
+    :math:`L = D - A` is a :math:`n \\times n` symmetric matrix, where 
     :math:`n` is the number of graph nodes, :math:`D` is the diagonal matrix 
     with :math:`D(i)` equal to the  degree of the i-th node (or the sum of the 
     weight of the edges with an extremity at the i-th node) and :math:`A` the 
@@ -34,8 +34,8 @@ def laplacian_eigs(
     edge :math:`e` exists between the i-th and j-th nodes.
 
     For a connected graph (i.e. with one connected component), 
-    :math:`\operatorname{Ker}(L) = <(1, 1, ..., 1)^\\top>`, and the eigen values
-    verify :math:`0 = \\lambda_1 < \\lambda_2 \leq \\ldots \\lambda_n`.
+    :math:`\\operatorname{Ker}(L) = <(1, 1, ..., 1)^\\top>`, and the eigen values
+    verify :math:`0 = \\lambda_1 < \\lambda_2 \\leq \\ldots \\lambda_n`.
 
     This function computes the first `k` eigen values and eigen vectors, 
     see parameter `k` below.
@@ -129,7 +129,7 @@ def laplacian_pseudo_inverse(
     Computes the pseudo inverse of the Laplacian matrix, for a connected graph.
 
     Let :math:`L` be the (weighted) Laplacian matrix of the graph, i.e.
-    :math:`L = D - A` is a :math:`n \times n` symmetric matrix, where 
+    :math:`L = D - A` is a :math:`n \\times n` symmetric matrix, where 
     :math:`n` is the number of graph nodes, :math:`D` is the diagonal matrix 
     with :math:`D(i)` equal to the  degree of the i-th node (or the sum of the 
     weight of the edges with an extremity at the i-th node) and :math:`A` the 
@@ -137,7 +137,7 @@ def laplacian_pseudo_inverse(
     edge :math:`e` exists between the i-th and j-th nodes.
 
     For a connected graph (i.e. with one connected component), 
-    :math:`\operatorname{Ker}(L) = <(1, 1, ..., 1)^\\top>`, and the eigen values
+    :math:`\\operatorname{Ker}(L) = <(1, 1, ..., 1)^\\top>`, and the eigen values
     verify :math:`0 = \\lambda_1 < \\lambda_2 \leq \\ldots \\lambda_n`.
 
     Let :math:`L^{+}` be the pseudo inverse of the Laplacian matrix, then
@@ -155,7 +155,7 @@ def laplacian_pseudo_inverse(
         L^{+} \\cdot L = L \\cdot L^{+} = \\sum_{i} u_i \\cdot u_i^\\top,
 
     with the same sum indices as above, is the orthogonal projection onto 
-    :math:`\operatorname{Im}(L) = \operatorname{Ker}(L)^\\bot`.
+    :math:`\\operatorname{Im}(L) = \operatorname{Ker}(L)^\\bot`.
 
     This function computes the approximation of the pseudo inverse of 
     the Laplacian matrix by accounting for the first `k` eigen values and 

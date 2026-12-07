@@ -227,7 +227,7 @@ def reduce_graph_spectral_kmeans(
     The `n` graph nodes are embedded in a space of dimension `m=embedding_space_dim`
     as follows. Let :math:`u_j` and :math:`\\lambda_j`, :math:`j=0, \\ldots, n-1`, be
     the eigenvectors and eigenvalues of the Laplacian matrix of `G`, with 
-    :math:`0 = \\lambda_0 < \\lambda_1 \leq \\ldots \\lambda_{n-1}`. The graph node of index
+    :math:`0 = \\lambda_0 < \\lambda_1 \\leq \\ldots \\lambda_{n-1}`. The graph node of index
     `i` (:math:`i = 0, \\ldots, n-1`) is represented by the point of coordinate 
     :math:`(u_1(i), \\ldots, u_m(i))`; i.e. with `U` the :math:`n\times m` matrix
     whose columns are the first eigenvectors with strictly positive eigenvalues
