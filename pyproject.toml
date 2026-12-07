@@ -1,6 +1,6 @@
 # Choosing the build backend:
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 # Project metadata
@@ -18,11 +18,11 @@ authors = [
   { name="Julien Straubhaar", email="julien.straubhaar@unine.ch"}
 ]
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE"]
 keywords = ["graph", "karst", "statistics", "geomorphology"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
 

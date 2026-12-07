@@ -37,12 +37,12 @@ Alternatively:
 .. tip::
     To check if the installation was done properly, from the source directory, and after instaling **karstnet**, run::
         
-    pytest tests/test_karstnet.py
+        pytest tests/test_karstnet.py
 
 
 Python environment
 ------------------
-The file  `karstnet_env.yml <https://github.com/karstnet/karstnet/blob/main/karstnet_env.yml>`_ provided in the `Github repository <https://github.com/karstnet/karstnet>`_ can be used to create a new environment named `karstnet` (modify the first line in the file to change the environment name) with all dependencies including those for running Jupyter notebooks ; e.g. using `conda`, type in a terminal (Python prompt)::
+The file  `karstnet_env.yml <https://github.com/karstnet/karstnet/blob/master/karstnet_env.yml>`_ provided in the `Github repository <https://github.com/karstnet/karstnet>`_ can be used to create a new environment named `karstnet` (modify the first line in the file to change the environment name) with all dependencies including those for running Jupyter notebooks ; e.g. using `conda`, type in a terminal (Python prompt)::
 
     conda env create -f karstnet_env.yml
 
@@ -66,3 +66,10 @@ To use karstnet in a Jupyter notebook, you also need to install the following pa
  * ipykernel
  * ipympl
  * pyvista[jupyter]
+
+Important note
+--------------
+To use multiprocessing properly (functions `karsntet.tools.krige_node_attribute_mp` and `karsntet.tools.sgs_node_attribute_mp`), use the method 'fork' (this should be set explicitly from python 3.14, because it's not the default); if needed, at the beginning of your script, add the following lines::
+    
+    import multiprocessing
+    multiprocessing.set_start_method("fork", force=True)

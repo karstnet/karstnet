@@ -146,6 +146,15 @@ To use karstnet in a Jupyter notebook, you also need to install the following pa
 - ipympl
 - pyvista[jupyter]
 
+### Important note
+
+To use multiprocessing properly (functions `karsntet.tools.krige_node_attribute_mp` and `karsntet.tools.sgs_node_attribute_mp`), use the method 'fork' (this should be set explicitly from python 3.14, because it's not the default); if needed, at the beginning of your script, add the following lines:
+
+```    
+import multiprocessing
+multiprocessing.set_start_method("fork", force=True)
+```
+
 ## Documentation and examples
 
 The documentation of Karstnet is on https://karstnet.readthedocs.io.

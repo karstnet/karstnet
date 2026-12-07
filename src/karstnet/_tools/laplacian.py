@@ -1,6 +1,6 @@
 """
 Module `_tools.laplacian`
-------------------------
+-------------------------
 
 The module `_tools.laplacian` is accessible as `tools`. It contains functions
 related to the Laplacian matrix of a graph.

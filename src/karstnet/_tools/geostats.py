@@ -1342,6 +1342,15 @@ def krige_node_attribute_mp(
     Note: if `nproc=None`, `nproc=-1` is used.
 
     See function :func:`krige_node_attribute` for details.
+
+    Important
+    ---------
+    To use multiprocessing properly, use the method 'fork' (this should be set explicitly 
+    from python 3.14, because it's not the default); if needed, at the beginning of your script, 
+    add the following lines:
+    
+    >>> import multiprocessing
+    >>> multiprocessing.set_start_method("fork", force=True)
     """
     if update_graph:
         # Set node attribute names for output
@@ -1897,6 +1906,15 @@ def sgs_node_attribute_mp(
     of processes used.
 
     See function :func:`sgs_node_attribute` for details.
+
+    Important
+    ---------
+    To use multiprocessing properly, use the method 'fork' (this should be set explicitly 
+    from python 3.14, because it's not the default); if needed, at the beginning of your script, 
+    add the following lines:
+    
+    >>> import multiprocessing
+    >>> multiprocessing.set_start_method("fork", force=True)
     """
     if update_graph:
         # Set node attribute name for output

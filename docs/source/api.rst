@@ -56,7 +56,25 @@ misc
 tools
 =====
 
-.. automodule:: tools
+.. automodule:: _tools.adjust
+   :members:
+
+.. automodule:: _tools.flow
+   :members:
+
+.. automodule:: _tools.geostats
+   :members:
+
+.. automodule:: _tools.laplacian
+   :members:
+
+.. automodule:: _tools.memb
+   :members:
+
+.. automodule:: _tools.random_walk
+   :members:
+
+.. automodule:: _tools.spectral_embedding
    :members:
 
 utils

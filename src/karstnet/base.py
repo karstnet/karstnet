@@ -1,6 +1,8 @@
-#    Copyright (C) 2018-2025 by
+#    Copyright (C) 2018-2026 by
 #    Philippe Renard <philippe.renard@unine.ch>
 #    Pauline Collon <pauline.collon@univ-lorraine.fr>
+#    Celia Trunz <celia.trunz@unine.ch>
+#    Julien Straubhaar <julien.straubhaar@unine.ch>
 #    All rights reserved.
 #    MIT license.
 #

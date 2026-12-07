@@ -7,8 +7,8 @@ venv/
 .idea/
 env/
 build/
-data/test_export_example.yaml
-data/test_export_examples/
+docs/source/data/test_export_example.yaml
+docs/source/data/test_export_examples/
 
 zzz*
 .DS_Store
