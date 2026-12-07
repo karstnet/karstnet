@@ -68,7 +68,7 @@ Environment:
 
 Karstnet is a python3 project providing tools for the statistical analysis of karstic networks.
 
-Please check the file [changelog.md](changelog.md) to track the novel functionalities of karstnet.
+Please check the file [changelog.md](https://github.com/karstnet/karstnet/blob/master/changelog.md) to track the novel functionalities of karstnet.
 
 ## Installation from [PyPI](https://pypi.org/project/karstnet)
 
@@ -160,12 +160,12 @@ multiprocessing.set_start_method("fork", force=True)
 
 The documentation of Karstnet is on https://karstnet.readthedocs.io.
 
-The notebooks (examples) from the documentation are available in [docs/source/notebooks](https://github.com/karstnet/karstnet/tree/master/docs/source/notebooks).
+The notebooks (examples) from the documentation are available in [docs/source/notebooks](https://github.com/karstnet/karstnet/blob/master/docs/source/notebooks).
 
 ### Additional resources
 
 A french version of a guide for students willing to code karstnet extensions is available:
-[FR_GuideDebutant_karstnet_jupyter_github.pdf](docs/pdf/FR_GuideDebutant_karstnet_jupyter_github.pdf)
+[FR_GuideDebutant_karstnet_jupyter_github.pdf](https://github.com/karstnet/karstnet/blob/master/docs/pdf/FR_GuideDebutant_karstnet_jupyter_github.pdf)
 
 **Remark on ENTROPIES**
 
@@ -184,12 +184,12 @@ The karstnet package implements some of the statistical metrics that were invest
 - Collon, P., Bernasconi D., Vuilleumier C., and Renard P., 2017, Statistical metrics for the characterization of karst network geometry and topology. Geomorphology. 283: 122-142 [doi:10.1016/j.geomorph.2017.01.034]
 (http://dx.doi.org/doi:10.1016/j.geomorph.2017.01.034)
 
-An **updated paper** (see remarks below) is available in the "doc" folder of this github repository, [2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf](docs/pdf/2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf), and 
+An **updated paper** (see remarks below) is available in the "doc" folder of this github repository, [2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf](https://github.com/karstnet/karstnet/blob/master/docs/pdf/2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf), and 
 can be downloaded here  <https://hal.univ-lorraine.fr/hal-01468055v3/document> (complete link : <https://hal.univ-lorraine.fr/hal-01468055>).
 
 **Concerning the paper, important remarks should be made :** 
 
-There was some **errors** in the old Matlab implementation (the one used for the paper) **that have been corrected in Karstnet**. A **corrigendum** has been published in Geomorphology journal : Geomorphology 389, 107848. [doi:10.1016/j.geomorph.2021.107848](http://dx.doi.org/doi:10.1016/j.geomorph.2021.107848). The **results** obtained on the same 34 networks than the ones used for the paper but with the **implementation of Karstnet** are proposed for information in [New_Statistics_results.xls](docs/data_table/NewStatistics_result.xlsx) as well as the updated author version of the paper in pdf: [2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf](docs/pdf/2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf).
+There was some **errors** in the old Matlab implementation (the one used for the paper) **that have been corrected in Karstnet**. A **corrigendum** has been published in Geomorphology journal : Geomorphology 389, 107848. [doi:10.1016/j.geomorph.2021.107848](http://dx.doi.org/doi:10.1016/j.geomorph.2021.107848). The **results** obtained on the same 34 networks than the ones used for the paper but with the **implementation of Karstnet** are proposed for information in [New_Statistics_results.xls](https://github.com/karstnet/karstnet/blob/master/docs/data_table/NewStatistics_result.xlsx) as well as the updated author version of the paper in pdf: [2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf](https://github.com/karstnet/karstnet/blob/master/docs/pdf/2016Pap_Collon_Geomorphology_Autho_Upd_2021.pdf).
 
 Here we summarize the main differences : 
 
@@ -215,4 +215,4 @@ Karstnet is developped by the Karstnet team:
 
 ## License
 
-Released under the [MIT license](LICENSE).
+Released under the [MIT license](https://github.com/karstnet/karstnet/blob/master/LICENSE).
