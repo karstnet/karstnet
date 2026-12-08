@@ -1,11 +1,16 @@
 
-## V2.0.0 (xx/12/2026) - Julien Straubhaar & Celia Trunz
+## V2.0.2 (08/12/2026) - Julien Straubhaar & Celia Trunz
 - PACKAGE REDESIGN 
 - New modules / packages:
 	- io: import / export functions, various format are handled (previous import export functions still available)
 	- clean: functions used to clean the graph before instantiating the KGraph object
 	- view: functions for plotting / viewing graphs (in 2D and 3D, based on networkx / matplotlib / pyvista) (main argument is a Networkx graph for more generality - can be used with kg.graph for a KGraph object)
-	- tools: various tools and algorithm for graphs
+	- tools: various tools and algorithm for graphs, including:
+		- geostatistics : variogram analysis, kriging, sequential Gaussian simulation of a node property
+		- maximum excluded mass burning (MEMB) algorithm and spectral embedding (based on laplacian matrix of the graph)
+		- fractal dimension (based on MEMB)
+		- random walk dimension
+		- flow (laminar) in network without / with boundary condition, equivalent conductance, conductance exponent
 	- utils: basic utilities
 - New notebooks: numerous notebooks has been added for illustrating different aspects of karstnet
 

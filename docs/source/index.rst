@@ -8,7 +8,7 @@ Karstnet
 
 .. Update manually here! see ../../src/geone/_version.py
 
-**Current version : 2.0.0**
+**Current version : 2.0.2**
 
 Karstnet is a python 3 package for the statistical analysis of 
 the geometry and topology of karstic networks. 

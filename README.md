@@ -64,7 +64,7 @@ Environment:
 
 [![Documentation Status](https://readthedocs.org/projects/karstnet/badge/?version=latest)](https://karstnet.readthedocs.io/en/latest/?badge=latest)
 
-**Current version : 2.0.0 - December 2026** <!-- Update manually here! see src/karstnet/_version.py -->
+**Current version : 2.0.2 - December 2026** <!-- Update manually here! see src/karstnet/_version.py -->
 
 Karstnet is a python3 project providing tools for the statistical analysis of karstic networks.
 
